@@ -1,0 +1,14 @@
+{
+  "name": "aetherius",
+  "owner": {
+    "name": "Aleksa Simic (Aetherius)",
+    "url": "https://www.aetherius-solutions.com"
+  },
+  "plugins": [
+    {
+      "name": "mobile-ai-readiness",
+      "source": "./",
+      "description": "Score how ready an iOS, Android or Kotlin Multiplatform codebase is for AI coding agents, get the top fixes, and draft per-module CLAUDE.md files."
+    }
+  ]
+}

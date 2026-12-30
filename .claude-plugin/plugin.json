@@ -1,0 +1,12 @@
+{
+  "name": "mobile-ai-readiness",
+  "version": "0.1.0",
+  "description": "Score how ready an iOS, Android or Kotlin Multiplatform codebase is for AI coding agents (0-100), get the top fixes, and draft root and per-module CLAUDE.md/AGENTS.md files.",
+  "author": {
+    "name": "Aleksa Simic",
+    "url": "https://www.aetherius-solutions.com"
+  },
+  "homepage": "https://www.aetherius-solutions.com/ai-readiness",
+  "license": "MIT",
+  "keywords": ["ios", "android", "kotlin-multiplatform", "kmp", "claude-md", "agents-md", "architecture", "ai-readiness"]
+}
