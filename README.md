@@ -72,13 +72,17 @@ computed: [`rubric.md`](skills/mobile-ai-readiness/references/rubric.md).
 
 **Bands:** 80+ agent-ready · 60–79 workable · 40–59 risky · under 40 not ready.
 
-## Example
+## Examples
 
-[DroidconKotlin](https://github.com/touchlab/DroidconKotlin), a well-known open-source
-KMP app, scores **49/85 (provisional, 58%: risky)**. The scanner's highlights:
-11 of 17 screens follow the one-ViewModel rule, 61 of 94 dependencies are injected
-through an interface, and there are no ViewModel tests.
-[Full report](examples/DroidconKotlin.md).
+| Example | Stack | Score | Report |
+|---|---|---|---|
+| [recipes-android](examples/recipes-android) | Native Android, Compose, Hilt | **46/85** (risky) | [report](examples/recipes-android/ai-readiness-report.md) |
+| [recipes-ios](examples/recipes-ios) | Native iOS, SwiftUI, SPM | **56/85** (workable) | [report](examples/recipes-ios/ai-readiness-report.md) |
+| [DroidconKotlin](https://github.com/touchlab/DroidconKotlin) | Kotlin Multiplatform | **49/85** (risky) | [report](examples/DroidconKotlin.md) |
+
+The two recipe apps are small samples written for this repo, each with a few
+realistic problems marked in the code, so you can check every finding against
+its source. [What's planted and what the scanner caught](examples/README.md).
 
 ## Supported stacks
 

@@ -1,0 +1,7 @@
+included:
+  - App
+  - Packages/Sources
+  - Packages/Tests
+disabled_rules:
+  - todo
+line_length: 140
