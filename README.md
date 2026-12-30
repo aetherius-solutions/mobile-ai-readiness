@@ -102,7 +102,7 @@ requests are welcome.
 
 We set up mobile codebases for AI-assisted development: assessment, project
 instructions, module context and team handover.
-[Book a free 20-minute review of your report](https://www.aetherius-solutions.com/ai-readiness?utm_source=github&utm_medium=readme&utm_campaign=mobile-ai-readiness#review).
+[Book a free 20-minute review of your report](https://www.aetherius-solutions.com/contact?utm_source=github&utm_medium=readme&utm_campaign=mobile-ai-readiness).
 
 ## License
 
